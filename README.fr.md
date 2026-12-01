@@ -1,13 +1,17 @@
 # reefbeat⚡Backup
+
 > Fait partie de l'[**écosystème ReefTech**](https://elwinmage.github.io/reeftank/)
 <p align="center">
   <img src="icon.png"  width="50%"/>
 </p>
 
-**🇫🇷 Français** · [🇬🇧 English](README.md)
+[![GH-release](https://img.shields.io/github/v/release/Elwinmage/reefbeatEnergyBackup.svg?style=flat-square)](https://github.com/Elwinmage/reefbeatEnergyBackup/releases)
+[![GH-last-commit](https://img.shields.io/github/last-commit/Elwinmage/reefbeatEnergyBackup.svg?style=flat-square)](https://github.com/Elwinmage/reefbeatEnergyBackup/commits/main)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+
+# Supported Languages: [<img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" width="5%"/>](https://github.com/Elwinmage/reefbeatEnergyBackup/blob/main/README.md) [<img src="https://flagicons.lipis.dev/flags/4x3/fr.svg" width="5%"/>](https://github.com/Elwinmage/reefbeatEnergyBackup/blob/main/README.fr.md) [<img src="https://flagicons.lipis.dev/flags/4x3/de.svg" width="5%"/>](https://github.com/Elwinmage/reefbeatEnergyBackup/blob/main/README.de.md) [<img src="https://flagicons.lipis.dev/flags/4x3/es.svg" width="5%"/>](https://github.com/Elwinmage/reefbeatEnergyBackup/blob/main/README.es.md) [<img src="https://flagicons.lipis.dev/flags/4x3/it.svg" width="5%"/>](https://github.com/Elwinmage/reefbeatEnergyBackup/blob/main/README.it.md) [<img src="https://flagicons.lipis.dev/flags/4x3/nl.svg" width="5%"/>](https://github.com/Elwinmage/reefbeatEnergyBackup/blob/main/README.nl.md) [<img src="https://flagicons.lipis.dev/flags/4x3/pl.svg" width="5%"/>](https://github.com/Elwinmage/reefbeatEnergyBackup/blob/main/README.pl.md) [<img src="https://flagicons.lipis.dev/flags/4x3/pt.svg" width="5%"/>](https://github.com/Elwinmage/reefbeatEnergyBackup/blob/main/README.pt.md)
 
 ---
-
 Système autonome de monitoring et de gestion de batterie de secours pour aquarium récifal Red Sea (ReefWave, ReefRun, DC Skimmer, DC Pump).
 
 <!-- ecosystem:start -->
@@ -110,7 +114,7 @@ L'ensemble est documenté sur la [page du projet ReefTech](https://elwinmage.git
   - [Niveau 2 — Montage normal (recommandé)](#niveau-2--montage-normal-recommandé)
   - [Niveau 3 — Montage avancé](#niveau-3--montage-avancé)
   - [Augmentation d'autonomie](#augmentation-dautonomie)
-- [Configuration](#-configuration)
+- [Configuration](#️-configuration)
 - [Home Assistant](#-home-assistant)
 - [Blueprint test de batterie](#-blueprint-test-automatique-de-batterie)
 - [Notifications push](#-notifications-push-ntfysh)
